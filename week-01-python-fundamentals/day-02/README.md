@@ -44,8 +44,47 @@ will be integrated in future exercises.
 
 ## Mistakes and Lessons Learned
 
-To be updated after practical implementation.
 
-## Next Learning
+### Task 3 - Application Availability Monitoring
 
-Loops and monitoring multiple servers.
+File: availability_monitor.py
+
+#### Objective
+
+Calculate application availability and generate
+threshold-based alerts.
+
+#### Concepts Practiced
+
+- Arithmetic operators
+- Conditional statements
+- Logical operators
+- Dynamic user input
+- SLA availability calculation
+
+#### Error Encountered
+
+Used the OR operator instead of AND while
+checking the availability range.
+
+This caused critical availability values
+to be incorrectly classified as WARNING.
+
+#### Resolution
+
+Simplified the elif condition because Python
+evaluates conditional statements sequentially.
+
+#### Lessons Learned
+
+- Understand the difference between AND and OR.
+- Avoid redundant conditions.
+- Test every conditional branch.
+- Test boundary values.
+- Use consistent variable names and decimal formatting.
+
+#### Current Limitations
+
+- Manual input of monitoring metrics.
+- Input validation is not implemented.
+.
