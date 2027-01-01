@@ -627,47 +627,35 @@ After completing Day 03, I should be able to:
 - Implement a bounded retry mechanism.
 - Generate consolidated infrastructure reports.
 
----
 
-## Progress Tracker
+## Errors Encountered and Lessons Learned
 
-- [ ] For loop
-- [ ] While loop
-- [ ] Range function
-- [ ] Break and continue
-- [ ] Task 01 - Multiple server checks
-- [ ] Task 02 - CPU monitoring
-- [ ] Task 03 - Server health summary
-- [ ] Task 04 - Connection retry
-- [ ] Final infrastructure monitoring project
-- [ ] Test all scripts
-- [ ] Document actual errors and resolutions
-- [ ] Code review
-- [ ] GitHub push
+| Error | Root Cause | Resolution |
+|---|---|---|
+| Missing last server | range excludes stop value | Used total_servers + 1 |
+| Incorrect application status | Case-sensitive comparison | Compared lowercase strings |
+| Incorrect warning thresholds | Used same threshold for all resources | Applied resource-specific thresholds |
+| Missing overall health status | Individual conditions were not combined | Used logical OR conditions |
+| Counters remained zero | Counters were not incremented | Used += 1 |
+| Repeated summary | Summary was inside the loop | Moved summary outside the loop |
 
----
+## Key Learnings
 
-## Personal Learning Notes
+- Combining loops and conditional statements.
+- Implementing resource-specific monitoring thresholds.
+- Calculating overall infrastructure health.
+- Managing counters across multiple iterations.
+- Generating consolidated infrastructure reports.
+- Debugging logical errors and boundary conditions.
 
-Update this section after completing the practical tasks.
+## Current Limitations
 
-### Errors Encountered
+- Metrics are entered manually.
+- No actual server connectivity.
+- Input validation is not implemented.
+- Runtime testing is pending.
 
-Pending practical implementation.
 
-### Root Cause
-
-Pending investigation.
-
-### Resolution
-
-Pending implementation.
-
-### Lessons Learned
-
-Pending practical completion.
-
----
 
 ## Author
 
